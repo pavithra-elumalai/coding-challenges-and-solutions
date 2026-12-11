@@ -1,2 +1,5 @@
 # coding-challenges-and-solutions
-A collection of algorithmic challenges and problem-solving exercises implemented in JavaScript. Focused on strengthening data structures, algorithms, logical reasoning, and writing efficient, optimized solutions with an emphasis on time and space complexity.
+
+A growing collection of coding solutions that reflects my commitment to continuous learning, analytical thinking, and writing efficient, well-structured code. Focused on building strong problem-solving abilities through consistent practice and an emphasis on code quality and optimization.
+
+**Solve with logic. Write with clarity. Optimize with purpose.**
