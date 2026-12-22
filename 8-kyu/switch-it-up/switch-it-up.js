@@ -1,6 +1,8 @@
 function switchItUp(number){
-//Write your own Code!
-  switch (number) {
+switch (number) {
+    case 0:
+        return 'Zero'
+        break;
     case 1:
         return 'One'
         break;
@@ -29,6 +31,6 @@ function switchItUp(number){
         return 'Nine'
         break;
     default:
-        return 'Zero'
-      }
+        return 'Invalid'
 }
+  }
