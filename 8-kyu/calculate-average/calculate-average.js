@@ -1,7 +1,5 @@
 function findAverage(array) {
-  // your code here
-   let arrayOfLength = array.length
-  return array.reduce((acc,arr)=>{
-    return acc+arr/arrayOfLength
+    return array.reduce((acc,arr)=>{
+    return acc+arr/array.length
   },0)
 }
